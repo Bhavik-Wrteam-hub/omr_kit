@@ -35,10 +35,23 @@ and the score. It all runs on the phone, without a server or a scanning machine.
 
 ## From photo to score
 
-| 1. Photograph the sheet | 2. It gets straightened | 3. Every bubble is read |
-| :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/photo-of-filled-omr-sheet.jpg" width="240" alt="Photo of a filled OMR answer sheet on a desk, tilted and half in shadow"> | <img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/straightened-answer-sheet.jpg" width="240" alt="The same answer sheet, flat and without shadows"> | <img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/marked-answer-sheet.jpg" width="240" alt="The answer sheet with green ticks, red crosses and an orange question mark"> |
-| Tilted, half in shadow. | Tilt and shadows are gone. | Green is correct, red is wrong,<br>orange needs a person. |
+<table>
+  <tr>
+    <th width="33%">1. The photo</th>
+    <th width="33%">2. Flattened</th>
+    <th width="33%">3. Read and scored</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/photo-of-filled-omr-sheet.jpg" width="240" alt="Photo of a filled OMR answer sheet on a desk, tilted and half in shadow"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/straightened-answer-sheet.jpg" width="240" alt="The same answer sheet, flat and without shadows"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Bhavik-Wrteam-hub/omr_kit/main/doc/screenshots/marked-answer-sheet.jpg" width="240" alt="The answer sheet with green ticks, red crosses and an orange question mark"></td>
+  </tr>
+  <tr>
+    <td align="center">Tilted, half in shadow.</td>
+    <td align="center">Tilt and shadows are gone.</td>
+    <td align="center">Green is correct, red is wrong, orange needs a person.</td>
+  </tr>
+</table>
 
 Picture 1 is a sample made for this page: a sheet from omr_kit on a
 computer-generated desk. Pictures 2 and 3 are what omr_kit made of it.
