@@ -1,0 +1,42 @@
+name: omr_kit_example
+description: Shows how to create, scan and score OMR sheets with omr_kit.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  omr_kit:
+    path: ../
+  share_plus: ">=12.0.0 <14.0.0"
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  image_picker_platform_interface: ^2.10.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    # A photo of a filled sheet for the tests. Not needed in a real app.
+    - assets/filled_sheet.jpg
+
+# Lets the OpenCV build reuse the CMake and Ninja of the Android SDK when they
+# are not installed separately.
+hooks:
+  user_defines:
+    dartcv4:
+      prefer_android_cmake: true
+      prefer_android_ninja: true
+      macos:
+        generator: Ninja
+      ios:
+        generator: Ninja

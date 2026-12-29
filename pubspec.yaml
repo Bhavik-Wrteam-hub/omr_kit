@@ -1,0 +1,55 @@
+name: omr_kit
+description: >-
+  OMR scanner and answer sheet generator for Flutter. Print bubble sheets as
+  PDF, scan them offline from a photo and score MCQ tests with negative marking.
+version: 0.1.0
+repository: https://github.com/Bhavik-Wrteam-hub/omr_kit
+issue_tracker: https://github.com/Bhavik-Wrteam-hub/omr_kit/issues
+
+topics:
+  - omr
+  - scanner
+  - opencv
+  - education
+  - pdf
+
+screenshots:
+  - description: Photo of a filled OMR answer sheet, tilted and half in shadow.
+    path: doc/screenshots/photo-of-filled-omr-sheet.jpg
+  - description: The same sheet after omr_kit removed the tilt and the shadows.
+    path: doc/screenshots/straightened-answer-sheet.jpg
+  - description: The result. Green is correct, red is wrong, orange needs a person.
+    path: doc/screenshots/marked-answer-sheet.jpg
+  - description: Unclear bubbles are shown to a person instead of being guessed.
+    path: doc/screenshots/review-unclear-answer.jpg
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+
+platforms:
+  android:
+  ios:
+
+dependencies:
+  dartcv4: ^2.3.3
+  flutter:
+    sdk: flutter
+  pdf: ^3.11.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+# Only read when this package itself is the root project (its own tests).
+# Apps that depend on omr_kit ignore this section. It lets the dartcv4 build
+# hook reuse the CMake and Ninja that ship with the Android SDK, so running
+# `flutter test` on a Mac needs no extra installs.
+hooks:
+  user_defines:
+    dartcv4:
+      prefer_android_cmake: true
+      prefer_android_ninja: true
+      macos:
+        generator: Ninja

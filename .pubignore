@@ -1,0 +1,16 @@
+# Same as .gitignore, plus files that are not part of the package.
+.dart_tool/
+.idea/
+.DS_Store
+*.iml
+/build/
+/coverage/
+/pubspec.lock
+/test.txt
+**/build/
+**/.flutter-plugins-dependencies
+**/ephemeral/
+**/Pods/
+**/Podfile.lock
+# The README loads these from GitHub.
+/doc/images/
